@@ -11,6 +11,8 @@
  - randomly select 2
  - objective is weighted average of two neighbors. The weight is dependent on the euclidean distance between the neighbors.
 
+------
+
 # Results:
 ## Feature Models:
 ### Models Tried: 
@@ -30,6 +32,8 @@ WHAT + EastWest
 - EIS: Median point + LR : Does better (check spreadsheet)
 
 
+------
+
 ## POM X:
 
 ### Models Used: 
@@ -42,6 +46,8 @@ WHAT + EastWest
 - Straight Forward: LR (default parameters: )
 - Smartass = Straight Forward
 
+
+------
 
 ## XOMOX:
 - xomo_all
