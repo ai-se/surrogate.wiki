@@ -4,7 +4,7 @@
 - Number of samples: 40
 
 ## Raw Data:
-
+[Surrogate_Study.xlsx](https://github.com/ai-se/surrogate/files/106912/Surrogate_Study.xlsx)
 
 ### SMOTE with regression doesn't seem to be helping
  - Find neighbors on the decision space
